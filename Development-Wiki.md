@@ -1,0 +1,1 @@
+This is the place for remote communication, and structuring of workflow. We'll be doing this as we move through a thorough development of the C4iOS core, before our first major launch.
