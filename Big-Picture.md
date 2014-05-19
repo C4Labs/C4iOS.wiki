@@ -32,3 +32,20 @@ Over the course of the last couple years I've been talking to [Kyle](http://buza
 
 ## C4 Book
 For a long while I have been collaborating with [Adam Tindale](http://www.adamtindale.com) a prof who now works at OCADU in Toronto. He is a strong advocate and was one of the original supporters of C4; he has also taught courses at OCADU that use C4 as the main programming language. We have talked about the idea of writing a book together. This summer he is getting back into learning C4 and will come up with some ideas for structuring a new course whose content could provide the basis for an book.
+
+## World-Facing
+It would be great to also discuss things like marketing, advancement, mission, etc. Currently, C4 has officially released for almost 2 years and despite not doing much in terms of promotion, there has been a ton of activity all over the world with C4. 
+
+From now on it would be great to have some discussions about:
+
+* who the biggest audience is
+* how to reach that audience
+* what to say about C4 (i.e. mission statements, tag lines, etc.)
+
+I think this will make it easier for people to get into the project.
+
+For reaching audiences, a couple ideas I have are:
+
+* get into conference circuits, like [CocoaConf](http://cocoaconf.com)
+* start a weekly tutorial / publication, like [NSHipster](http://nshipster.com)
+* promote on Tech Crunch (w/ new features + examples app when its ready)
