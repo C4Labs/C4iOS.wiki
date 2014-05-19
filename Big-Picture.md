@@ -1,4 +1,6 @@
-This is the page for discussing the big picture for C4.
+There are a ton of great opportunities to move forward with in terms of developing C4. The following list is just a few of the main ideas that have been floating around over the couple of months.
+
+I'll work hard on keeping this dialog going with everyone.
 
 ## Core API Development
 In the last months we have started to change the core API for C4, with components that now use blocks and 
