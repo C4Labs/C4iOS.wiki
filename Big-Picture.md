@@ -25,5 +25,8 @@ I have more info on our Basecamp brainstorm session, so if you're interested [em
 ## Physics Integration
 In April, I had a lot of conversations with [Karl](https://twitter.com/karljensen) about C4 and we got onto the subject of looking at various solutions for building a physics component for C4. He's been doing some research into various kits including Box2D, UIDynamics and SpriteKit to see he can come up with a good way to move forward. There is no basecamp / brainstorm session yet about solutions and directions.
 
+## Social Integration
+Over the course of the last couple years I've been talking to [Kyle](http://buza.mitplw.com) about the direction of C4. Recently, [Steven](http://www.zanopan.com) mentioned his interest in working on integrating Social frameworks like Twitter, Facebook, etc. to C4; this is an idea that Kyle has also mentioned would be great if we got it right.
+
 ## C4 Book
 For a long while I have been collaborating with [Adam Tindale](http://www.adamtindale.com) a prof who now works at OCADU in Toronto. He is a strong advocate and was one of the original supporters of C4; he has also taught courses at OCADU that use C4 as the main programming language. We have talked about the idea of writing a book together. This summer he is getting back into learning C4 and will come up with some ideas for structuring a new course whose content could provide the basis for an book.
