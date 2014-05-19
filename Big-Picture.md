@@ -1,7 +1,16 @@
 This is the page for discussing the big picture for C4.
 
 ## Core API Development
+In the last months we have started to change the core API for C4, with components that now use blocks and 
+eliminate touches (in favour of gestures) from the original API. [Alejandro](http://a-coding.com) has done tons of great work on this, including fixing the implementation of "styles" by basically tossing out the UIAppearance-based approach in favour of using NSInvocations.
 
+It would be great to start outlining a future plan for the core API, including things like:
+
+* coding style guide
+* how to design "plug-ins"
+* adding C4 to CocoaPods
+* scoping new features
+* ...? (Please add some here if you think of any)
 
 ## Data Visualization Framework
 At the Resonate Festival, in Belgrade, I talked a bit with [Dominikus](do.minik.us) about the possibility of designing a data visualization framework specific for iOS. Afterwards, we took some of the ideas we came up with and did a pretty decent brainstorm on what that framework might look like. Then, in May, I met with an IRAP advisor who was very interested in the subject of the project. IRAP is a funding agency for industrial research in Canada. The advisor's main contributions were:
