@@ -11,5 +11,10 @@ The app should:
 * have a unique look
 * have a modal for viewing code / explanation as per the examples online
 
-## NOTES
+## Sample Code
+I made a test of an animated Collection view, you can check it out [HERE](https://github.com/C4Code/CollectionViewTest). 
+
+It's a quick and dirty test, but it works.
+
+## Notes
 * would be great to get someone to design some look / UX for the app
