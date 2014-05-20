@@ -54,3 +54,14 @@ For reaching audiences, a couple ideas I have are:
 * get into conference circuits, like [CocoaConf](http://cocoaconf.com)
 * start a weekly tutorial / publication, like [NSHipster](http://nshipster.com)
 * promote on Tech Crunch (w/ new features + examples app when its ready)
+
+## New "SITE"
+The current site is getting outdated. For instance, the setup to build new content is complex, cumbersome and probably isn't the best platform for whatever next generation of the site will be. We should think about an appropriate design/integration/platform that will be forward-thinking and provide a strong foundation for building the C4 community in the future.
+
+Some things to think about:
+* should it be integrated with the C4 App
+* what is the best way to **share** small sketches
+* how can we more seamlessly integrate Github / S.O / Twitter
+* what do people need from the site that isn't already there?
+
+**PS** By "site" I mean "whatever's next", not specifically a single website that people can browse, but something more like an integrated platform for managing content, connecting with users, and administering the project.
