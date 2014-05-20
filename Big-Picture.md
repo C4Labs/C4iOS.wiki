@@ -15,9 +15,9 @@ It would be great to start outlining a future plan for the core API, including t
 * ...? (Please add some here if you think of any)
 
 ## C4 App
-There should be a wicked app for C4 that showcases the project, it's potential, and gives people the opportunity to see and play with all the examples listed online.
+There should be a badass app for C4 that showcases the project, it's potential, and gives people the opportunity to see and play with all the examples listed online.
 
-Check out the 
+Check out the [[C4 App]] project page.
 
 ## Data Visualization Framework
 At the Resonate Festival, in Belgrade, I talked a bit with [Dominikus](do.minik.us) about the possibility of designing a data visualization framework specific for iOS. Afterwards, we took some of the ideas we came up with and did a pretty decent brainstorm on what that framework might look like. Then, in May, I met with an IRAP advisor who was very interested in the subject of the project. IRAP is a funding agency for industrial research in Canada. The advisor's main contributions were:
