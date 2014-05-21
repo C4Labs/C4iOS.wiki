@@ -3,7 +3,7 @@ For a long time I've been thinking about posting or writing about different topi
 Recently, I came across [Medium](www.medium.com) and think that this will be a great channel not only for posting, but for tutorials as well. They currently don't have support for custom domains, but that will come in time. For now, I'm just going to start by making a list of all the different things I did last year, a sort of topic-list:
 
 ### Tech Topics
-[] iBeacon
+- [] iBeacon
 [] Proximity sensing
 [] Core Bluetooth
 [] Mapkit Skinning
