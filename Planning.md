@@ -10,6 +10,8 @@ What would the numbering system look like based on features / schedules?
 
 -- drart : Why not have version numbers that correspond with iOS versions until such a time as C4 moves to other platforms? 
 
+-- aleph7 : We should use [semantic versioning](http://semver.org), that's what we need for CocoaPods too.
+
 ## Release Schedules
 Is there a good way to start planning out some schedules? My guess is to simply do the following
 
