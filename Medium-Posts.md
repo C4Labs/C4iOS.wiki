@@ -22,7 +22,7 @@ Recently, I came across [Medium](www.medium.com) and think that this will be a g
 - [ ] On building CityBits
 - [ ] On developing a business (series)
 - [ ] On building C4 (series)
-- [ ] On applying to the CMF
+- [x] [On applying to the CMF](https://medium.com/applying-for-cmf-funding)
 - [ ] On the development of a long-term client
 - [ ] On applying to CreativeBC
 - [ ] On presenting at Resonate
