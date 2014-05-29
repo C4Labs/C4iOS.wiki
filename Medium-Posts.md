@@ -22,7 +22,84 @@ Recently, I came across [Medium](www.medium.com) and think that this will be a g
 - [ ] On building CityBits
 - [ ] On developing a business (series)
     - [ ] First day
-    - [ ] Another
+    - [ ] Seeing Moon Cheese (i.e. their team)
+    - [ ] Getting City Bits Started
+    - [ ] More Client Work (F1)
+    - [ ] Down the rabbit hole (looking for funding in Canada) SRED May 27 email
+    - [ ] Extending Sapphire
+    - [ ] Getting Halo into places (May 31 email)
+    - [ ] To NFC or to bang your head against a wall
+    - [ ] Letting opportunities slip through the cracks
+    - [ ] I think this is the beginning of a beautiful friendship
+    - [ ] Pulled between roles
+    - [ ] Being poached
+    - [ ] The Big Picture
+    - [ ] I think this is the end of a terrible friendship
+    - [ ] Watching someone go down like the hindenburgh
+    - [ ] Syndicating
+    - [ ] That time you fly somewhere and realize your hopes are like a wave crashing against a cliff
+    - [ ] Just post that Aug 23 email to Alex
+    - [ ] Stretched to your limits, balancing a team and a demanding client
+    - [ ] Do you ever really finish with a tough client? (last days before the sept. launch)
+    - [ ] Seeing it through, when other contractors fall off the grid
+    - [ ] Trying to make things smooth - trying hard.
+    - [ ] Holding off on bad news until you get paid - is a good idea
+    - [ ] Documentary work, trying to start things up with Lewis
+    - [ ] And things start to roll gently along like a tumbleweed in the wind
+    - [ ] IRAP
+    - [ ] Hackathon
+    - [ ] CityBits
+    - [ ] CMF Research
+    - [ ] TIFF Application
+    - [ ] Troubleshooting remotely with SAP
+    - [ ] Butcher blocks – to build a desk.
+    - [ ] And then you get a stern letter from a lawyer
+    - [ ] And then you hire a lawyer
+    - [ ] Timeline & $1500 letter
+    - [ ] And then you stress over the situation even though your lawyer tells you not to
+    - [ ] Connecting with potential clients who clearly have no money
+    - [ ] CityBits - Research
+    - [ ] CityBits - Connecting with people
+    - [ ] CityBits - Experimentation
+    - [ ] CityBits - When you hire a friend and it all turns out great but different than we expected
+    - [ ] Remember that work i did in the first 10 days at Slant? I didn't get paid yet.
+    - [ ] A new year, time to hit the ground running
+    - [ ] CityBits - Production
+    - [ ] A talk in Vancouver with Jer Thorp and my opinions about the "scene"
+    - [ ] TIFF is on the books
+    - [ ] Code Core intro
+    - [ ] SAP MAP
+    - [ ] Halo
+    - [ ] Submitting CityBits
+    - [ ] SFU Talk
+    - [ ] VanCocoa Talk
+    - [ ] Getting to Know Vancouver
+    - [ ] Seriously Starting CMF
+    - [ ] Wondering if writing things out will help
+    - [ ] VOID CMF
+    - [ ] PAST DUE INVOICE REMINDER
+    - [ ] Tennis App
+    - [ ] Installing Halo
+    - [ ] Interactive Install Pitch _ to dale
+    - [ ] Code Core
+    - [ ] Resonate - Confusion / Leading up to
+    - [ ] Resonate - Ideas / Friends / Worth it?
+    - [ ] Meeting People who I know I can't Hire
+    - [ ] Preliminary CMF Concept - Writeup
+    - [ ] That time I really tried to start working with Lewis
+    - [ ] Course Outline
+    - [ ] Felton - Files
+    - [ ] Brainstorming Data Viz w/ Dominikus
+    - [ ] Pitching a new Project – And then the guy quits
+    - [ ] IRAP x2
+    - [ ] CMF Brainstorm
+    - [ ] Writing for CMF (Making the call)
+    - [ ] Strategic thinking
+    - [ ] Pitching and pitching - Mag / The Still.
+    - [ ] Prework (CodeCore)
+    - [ ] Sapphire again
+    - [ ] Yes. Today.
+
 - [ ] On building C4 (series)
 - [x] [On applying to the CMF](https://medium.com/applying-for-cmf-funding)
 - [ ] On the development of a long-term client
