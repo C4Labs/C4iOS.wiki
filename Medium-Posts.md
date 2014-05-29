@@ -21,6 +21,8 @@ Recently, I came across [Medium](www.medium.com) and think that this will be a g
 - [ ] On building Halo
 - [ ] On building CityBits
 - [ ] On developing a business (series)
+    - [ ] First day
+    - [ ] Another
 - [ ] On building C4 (series)
 - [x] [On applying to the CMF](https://medium.com/applying-for-cmf-funding)
 - [ ] On the development of a long-term client
