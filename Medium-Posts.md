@@ -21,8 +21,8 @@ Recently, I came across [Medium](www.medium.com) and think that this will be a g
 - [ ] On building Halo
 - [ ] On building CityBits
 - [ ] On developing a business (series)
-    - [ ] First day
-    - [ ] Seeing Moon Cheese (i.e. their team)
+    - [x] First day
+    - [x] Seeing Moon Cheese (i.e. their team)
     - [ ] Getting City Bits Started
     - [ ] More Client Work (F1)
     - [ ] Down the rabbit hole (looking for funding in Canada) SRED May 27 email
