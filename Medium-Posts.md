@@ -24,7 +24,7 @@ Recently, I came across [Medium](www.medium.com) and think that this will be a g
     - [x] First day
     - [x] Seeing Moon Cheese (i.e. their team)
     - [x] Getting City Bits Started
-    - [ ] More Client Work (F1)
+    - [x] More Client Work (F1)
     - [ ] Down the rabbit hole (looking for funding in Canada) SRED May 27 email
     - [ ] Extending Sapphire
     - [ ] Getting Halo into places (May 31 email)
