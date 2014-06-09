@@ -21,10 +21,10 @@ Recently, I came across [Medium](www.medium.com) and think that this will be a g
 - [ ] On building Halo
 - [ ] On building CityBits
 - [ ] On developing a business (series)
-    - [x] First day
-    - [x] Seeing Moon Cheese (i.e. their team)
-    - [x] Getting City Bits Started
-    - [x] More Client Work (F1)
+    - [x] [First day](https://medium.com/starting-slant/developing-a-business-part-1-ac967ebcbf2d)
+    - [x] [Seeing Moon Cheese (i.e. their team)](https://medium.com/starting-slant/starting-a-business-part-2-3088b9462ac)
+    - [x] [Getting City Bits Started](https://medium.com/starting-slant/starting-slant-part-3-d2cdb86917b)
+    - [x] [More Client Work (F1)](https://medium.com/slant-projects/starting-slant-part-4-16e0c030ceac)
     - [ ] Down the rabbit hole (looking for funding in Canada) SRED May 27 email
     - [ ] Extending Sapphire
     - [ ] Getting Halo into places (May 31 email)
