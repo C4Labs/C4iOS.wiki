@@ -26,6 +26,7 @@ Recently, I came across [Medium](www.medium.com) and think that this will be a g
     - [x] [Getting City Bits Started](https://medium.com/starting-slant/starting-slant-part-3-d2cdb86917b)
     - [x] [More Client Work (F1)](https://medium.com/slant-projects/starting-slant-part-4-16e0c030ceac)
     - [x] [Down the rabbit hole (looking for funding in Canada) SRED May 27 email](https://medium.com/starting-slant/starting-slant-part-4-d5ecf53afbad)
+    - [x] [Building MyRunway](https://medium.com/@CocoaFor/f4a7cdcc849f)
     - [ ] Extending Sapphire
     - [ ] Getting Halo into places (May 31 email)
     - [ ] To NFC or to bang your head against a wall
