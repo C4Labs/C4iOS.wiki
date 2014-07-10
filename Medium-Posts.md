@@ -28,7 +28,7 @@ Recently, I came across [Medium](www.medium.com) and think that this will be a g
     - [x] [Down the rabbit hole (looking for funding in Canada) SRED May 27 email](https://medium.com/starting-slant/starting-slant-part-4-d5ecf53afbad)
     - [x] [Building MyRunway](https://medium.com/@CocoaFor/f4a7cdcc849f)
     - [x] [Getting Halo into places (May 31 email)](https://medium.com/starting-slant/getting-halo-into-places-fe3ab9fb6e14)
-    - [ ] To NFC or to bang your head against a wall
+    - [x] [To NFC or to bang your head against a wall](https://medium.com/starting-slant/to-nfc-or-to-bang-your-head-against-a-wall-1ac32fb71c09)
     - [ ] Extending Sapphire
     - [ ] Letting opportunities slip through the cracks
     - [ ] I think this is the beginning of a beautiful friendship
