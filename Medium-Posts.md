@@ -29,7 +29,7 @@ Recently, I came across [Medium](www.medium.com) and think that this will be a g
     - [x] [Building MyRunway](https://medium.com/@CocoaFor/f4a7cdcc849f)
     - [x] [Getting Halo into places (May 31 email)](https://medium.com/starting-slant/getting-halo-into-places-fe3ab9fb6e14)
     - [x] [To NFC or to bang your head against a wall](https://medium.com/starting-slant/to-nfc-or-to-bang-your-head-against-a-wall-1ac32fb71c09)
-    - [ ] Extending Sapphire
+    - [x] [Extending Sapphire](https://medium.com/slant-projects/the-fashion-project-part-2-5a61700f5f75)
     - [ ] Letting opportunities slip through the cracks
     - [ ] I think this is the beginning of a beautiful friendship
     - [ ] Pulled between roles
