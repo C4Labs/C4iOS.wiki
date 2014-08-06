@@ -31,7 +31,7 @@ Recently, I came across [Medium](www.medium.com) and think that this will be a g
     - [x] [To NFC or to bang your head against a wall](https://medium.com/starting-slant/to-nfc-or-to-bang-your-head-against-a-wall-1ac32fb71c09)
     - [x] [Extending Sapphire](https://medium.com/slant-projects/the-fashion-project-part-2-5a61700f5f75)
     - [x] [Opportunity](https://medium.com/starting-slant/opportunity-16aef81ccb04)
-    - [ ] I think this is the beginning of a beautiful friendship
+    - [x] [I think this is the beginning of a beautiful friendship](https://medium.com/starting-slant/the-beginning-of-a-beautiful-friend-hip-9caf591c5116)
     - [ ] Pulled between roles
     - [ ] Being poached
     - [ ] The Big Picture
