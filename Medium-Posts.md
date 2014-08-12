@@ -32,7 +32,7 @@ Recently, I came across [Medium](www.medium.com) and think that this will be a g
     - [x] [Extending Sapphire](https://medium.com/slant-projects/the-fashion-project-part-2-5a61700f5f75)
     - [x] [Opportunity](https://medium.com/starting-slant/opportunity-16aef81ccb04)
     - [x] [I think this is the beginning of a beautiful friendship](https://medium.com/starting-slant/the-beginning-of-a-beautiful-friend-hip-9caf591c5116)
-    - [ ] Pulled between roles
+    - [x] [Pulled between roles](https://medium.com/starting-slant/pulled-between-roles-cb93be0c0e02)
     - [ ] Being poached
     - [ ] The Big Picture
     - [ ] I think this is the end of a terrible friendship
