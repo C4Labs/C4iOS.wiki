@@ -39,7 +39,7 @@ Recently, I came across [Medium](www.medium.com) and think that this will be a g
     - [ ] Watching someone go down like the hindenburgh
     - [ ] Syndicating
     - [ ] That time you fly somewhere and realize your hopes are like a wave crashing against a cliff (SAP/Apportable)
-    - [ ] Just post that Aug 23 email to Alex
+    - [x] [Just post that Aug 23 email to Alex](https://medium.com/@CocoaFor/e1ee21139791)
     - [ ] Stretched to your limits, balancing a team and a demanding client
     - [ ] Do you ever really finish with a tough client? (last days before the sept. launch)
     - [ ] Seeing it through, when other contractors fall off the grid
