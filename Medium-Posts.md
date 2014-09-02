@@ -34,9 +34,9 @@ Recently, I came across [Medium](www.medium.com) and think that this will be a g
     - [x] [I think this is the beginning of a beautiful friendship](https://medium.com/starting-slant/the-beginning-of-a-beautiful-friend-hip-9caf591c5116)
     - [x] [Pulled between roles](https://medium.com/starting-slant/pulled-between-roles-cb93be0c0e02)
     - [x] [Being poached](https://medium.com/starting-slant/pulled-between-roles-cb93be0c0e02)
-    - [ ] The Big Picture
-    - [ ] I think this is the end of a terrible friendship
-    - [ ] Watching someone go down like the hindenburgh
+    - [x] [The Big Picture](https://medium.com/starting-slant/the-downfall-of-a-working-relationship-a84d70ad0417)
+    - [x] [I think this is the end of a terrible friendship](https://medium.com/starting-slant/the-downfall-of-a-working-relationship-a84d70ad0417)
+    - [x] [Watching someone go down like the hindenburgh](https://medium.com/starting-slant/the-downfall-of-a-working-relationship-a84d70ad0417)
     - [ ] Syndicating
     - [ ] That time you fly somewhere and realize your hopes are like a wave crashing against a cliff (SAP/Apportable)
     - [x] [Just post that Aug 23 email to Alex](https://medium.com/@CocoaFor/e1ee21139791)
