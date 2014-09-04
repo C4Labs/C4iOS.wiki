@@ -37,8 +37,8 @@ Recently, I came across [Medium](www.medium.com) and think that this will be a g
     - [x] [The Big Picture](https://medium.com/starting-slant/the-downfall-of-a-working-relationship-a84d70ad0417)
     - [x] [I think this is the end of a terrible friendship](https://medium.com/starting-slant/the-downfall-of-a-working-relationship-a84d70ad0417)
     - [x] [Watching someone go down like the hindenburgh](https://medium.com/starting-slant/the-downfall-of-a-working-relationship-a84d70ad0417)
-    - [ ] Syndicating
-    - [ ] That time you fly somewhere and realize your hopes are like a wave crashing against a cliff (SAP/Apportable)
+    - [ ] ~~Syndicating~~
+    - [ ] ~~That time you fly somewhere and realize your hopes are like a wave crashing against a cliff~~
     - [x] [Just post that Aug 23 email to Alex](https://medium.com/@CocoaFor/e1ee21139791)
     - [x] [Stretched to your limits, balancing a team and a demanding client](https://medium.com/starting-slant/balancing-teams-and-demanding-clients-d802b82c1225)
     - [x] [Do you ever really finish with a tough client?](https://medium.com/starting-slant/good-clients-go-away-6e1ea20d235b)
