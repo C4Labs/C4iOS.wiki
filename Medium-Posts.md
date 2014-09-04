@@ -42,9 +42,9 @@ Recently, I came across [Medium](www.medium.com) and think that this will be a g
     - [x] [Just post that Aug 23 email to Alex](https://medium.com/@CocoaFor/e1ee21139791)
     - [x] [Stretched to your limits, balancing a team and a demanding client](https://medium.com/starting-slant/balancing-teams-and-demanding-clients-d802b82c1225)
     - [x] [Do you ever really finish with a tough client?](https://medium.com/starting-slant/good-clients-go-away-6e1ea20d235b)
-    ~~- [ ] Seeing it through, when other contractors fall off the grid~~
-    ~~- [ ] Trying to make things smooth - trying hard.~~
-    ~~- [ ] Holding off on bad news until you get paid - is a good idea~~
+    - [ ] ~~Seeing it through, when other contractors fall off the grid~~
+    - [ ] ~~Trying to make things smooth - trying hard.~~
+    - [ ] ~~Holding off on bad news until you get paid - is a good idea~~
     - [ ] Documentary work, trying to start things up with Lewis
     - [ ] And things start to roll gently along like a tumbleweed in the wind
     - [ ] IRAP
