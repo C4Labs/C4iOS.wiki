@@ -46,11 +46,11 @@ Recently, I came across [Medium](www.medium.com) and think that this will be a g
     - [ ] ~~Trying to make things smooth - trying hard.~~
     - [ ] ~~Holding off on bad news until you get paid - is a good idea~~
     - [x] [Documentary work, trying to start things up with Lewis](https://medium.com/the-c4-dev/trying-to-lew-c21c01391fdc)
-    - [ ] ~~And things start to roll gently along like a tumbleweed in the wind
+    - [ ] ~~And things start to roll gently along like a tumbleweed in the wind~~
     - [ ] IRAP
     - [ ] Hackathon
     - [ ] CityBits
-    - [ ] ~~CMF Research
+    - [ ] ~~CMF Research~~
     - [ ] TIFF Application
     - [ ] Troubleshooting remotely with SAP
     - [ ] Butcher blocks – to build a desk.
