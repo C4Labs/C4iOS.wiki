@@ -50,7 +50,7 @@ Recently, I came across [Medium](www.medium.com) and think that this will be a g
     - [ ] IRAP
     - [ ] Hackathon
     - [ ] CityBits
-    - [] ~~CMF Research
+    - [ ] ~CMF Research
     - [ ] TIFF Application
     - [ ] Troubleshooting remotely with SAP
     - [ ] Butcher blocks – to build a desk.
