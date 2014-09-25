@@ -45,12 +45,12 @@ Recently, I came across [Medium](www.medium.com) and think that this will be a g
     - [ ] ~~Seeing it through, when other contractors fall off the grid~~
     - [ ] ~~Trying to make things smooth - trying hard.~~
     - [ ] ~~Holding off on bad news until you get paid - is a good idea~~
-    - [ ] Documentary work, trying to start things up with Lewis
-    - [ ] And things start to roll gently along like a tumbleweed in the wind
+    - [x] [Documentary work, trying to start things up with Lewis](https://medium.com/the-c4-dev/trying-to-lew-c21c01391fdc)
+    - [ ] ~~And things start to roll gently along like a tumbleweed in the wind
     - [ ] IRAP
     - [ ] Hackathon
     - [ ] CityBits
-    - [ ] CMF Research
+    - [x] ~~CMF Research
     - [ ] TIFF Application
     - [ ] Troubleshooting remotely with SAP
     - [ ] Butcher blocks – to build a desk.
