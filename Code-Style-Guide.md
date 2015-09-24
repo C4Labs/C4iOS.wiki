@@ -28,3 +28,7 @@
 * Write closures without spaces around the `->`. For instance `()->()` instead of `() -> ()`.
 * Use `()` instead of `Void`. For instance `()->()` instead of `Void->Void`.
 * Call them actions, not closures. For instance `delay(time: Double, action: ()->())`.
+
+## Other
+
+For anything that was left out refer to the [GitHub Swift Style Guide](https://github.com/github/swift-style-guide)
