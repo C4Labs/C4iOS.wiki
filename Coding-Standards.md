@@ -34,6 +34,15 @@ Put `public` first. For instance `public internal(set) var a` instead of `intern
 ###### OP1
 Avoid force-unwrapping of optionals. Never use `!` unless you are completely certain that the optional will never be nil. Instead use `if let` and `guard`
 
+###### OP2
+Prefer `guard` over `if let` and always provide a reason for failure:
+```
+guard let v = variable else {
+    print("reason for failure")
+    return
+}
+v.doSomething()
+```
 
 ## Closures
 
