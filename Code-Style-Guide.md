@@ -1,5 +1,15 @@
 # C4 Code Style Guide
 
+## Naming
+
+* Use descriptive names with camel case. Class names should be capitalized, while method names and variables should start with a lower case letter.
+
+## Spacing
+
+* Indent using 4 spaces. Be sure to set this preference in Xcode.
+* Opening braces go on the same line as the statement. Closing braces go on their own line except when followed by an `else`.
+* There should be exactly one blank line between methods.
+
 ## Access Control
 
 * Use `private` sparingly. By default things are `internal`, so unless it's something that needs to be `public` just skip the access specifier. Use `private` only if the variable or function is an implementation detail.
