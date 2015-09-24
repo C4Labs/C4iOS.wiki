@@ -21,6 +21,14 @@
 ## Optionals
 
 * Never use `!` unless you are completely certain that the optional will never be nil. Instead use `if let` and `guard`
+* Default to `guard` and provide a reason for failure:
+```
+guard let v = variable else {
+    print("reason that the guard failed")
+}
+
+v.doSomething()
+```
 
 
 ## Closures
