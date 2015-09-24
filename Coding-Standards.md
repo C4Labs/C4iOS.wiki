@@ -53,6 +53,28 @@ Use `()` instead of `Void`. For instance `()->()` instead of `Void->Void`.
 ###### CL3
 Call them actions, not closures. For instance `delay(time: Double, action: ()->())`.
 
+##Initializers
+
+######I1
+Avoid creating multiple initializer by setting values for initializer variables:
+```
+init(someVar, anotherVar = 0.0, yetAnotherVar = "something")
+```
+
+Instead of: 
+```
+init(someVar) {
+    init(someVar, anotherVar: 0.0)
+}
+
+init(someVar, anotherVar: Double) {
+    init(someVar, anotherVar: 0.0, yetAnotherVar: "aString")
+}
+
+init(someVar, anotherVar: Double, yetAnotherVar : String) {
+    //actual init method
+}
+```
 
 ## Documentation
 
