@@ -25,6 +25,7 @@
 ```
 guard let v = variable else {
     print("reason that the guard failed")
+    return
 }
 
 v.doSomething()
