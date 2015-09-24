@@ -11,3 +11,10 @@
 ## Optionals
 
 * Never use `!` unless you are completely certain that the optional will never be nil. Instead use `if let` and `guard`
+
+
+## Closures
+
+* Write closures without spaces around the `->`. For instance `()->()` instead of `() -> ()`.
+* Use `()` instead of `Void`. For instance `()->()` instead of `Void->Void`.
+* Call them actions, not closures. For instance `delay(time: Double, action: ()->())`.
