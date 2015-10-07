@@ -35,7 +35,7 @@ For example, the `C4Log()` function requires some example code because it can ha
 /// C4Log("A message")
 /// C4Log(0)
 /// ````
-/// - parameter string: A formatted string that will print to the console
+/// - parameter string: A formatted string
 ```
 
 However, the description of something like an `enum` does not require an example:
