@@ -1,5 +1,3 @@
-# Documenting Standards
-
 This document describes the guidelines and specifications for documenting C4 code base. Anything that doesn't follow these guidelines will be rejected. Please read this carefully before contributing.
 
 ## Documenting style
