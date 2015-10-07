@@ -82,14 +82,14 @@ Always align the parameter descriptions to the longest parameter name.
 
 Do this: 
 ```
-/// - parameter red:              The red value for the new color [0.0 ... 1.0]
-/// - parameter anotherParameter: The green value for the new color [0.0 ... 1.0]
+/// - parameter red:              The red value...
+/// - parameter anotherParameter: The green value...
 ```
 
-Do NOT do this: 
+Do **NOT** do this: 
 ```
-/// - parameter red: The red value for the new color [0.0 ... 1.0]
-/// - parameter anotherParameter: The green value for the new color [0.0 ... 1.0]
+/// - parameter red: The red value...
+/// - parameter anotherParameter: The green value...
 ```
 
 ##Full Example
@@ -109,6 +109,23 @@ The following is a full example of a documented function:
 /// - returns: an new ExampleObject
 func exampleMethod(a: CGFloat, b: String, c: Int) {
     return ExampleObject(a, b, c)
+}
+```
+
+###### D7
+Remove spaces between a doc0 block and the method it is documenting.
+
+Do this:
+```
+/// An example method
+func exampleMethod() {
+}
+```
+Do **NOT** do this:
+```
+/// An example method
+
+func exampleMethod() {
 }
 ```
 
