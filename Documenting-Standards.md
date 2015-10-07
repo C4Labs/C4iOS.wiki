@@ -16,5 +16,5 @@ Code blocks should be wrapped with 4 ticks (above and below):
 ///````
 ///func example() {
 ///}
-///
+///````
 ```
