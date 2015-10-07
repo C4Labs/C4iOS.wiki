@@ -76,3 +76,23 @@ func example() -> Int {
     return 0
 }
 ```
+
+##Full Example
+The following is a full example of a documented function:
+
+```
+/// An example method that returns an ExampleObject
+///
+/// ````
+/// let eo = exampleMethod(1.0, "myImage", 2)
+/// ````
+///
+/// - parameter a:     CGFloat
+/// - parameter b: String
+/// - parameter c: Int
+///
+/// - returns: an new ExampleObject
+func exampleMethod(a: CGFloat, b: String, c: Int) {
+    return ExampleObject(a, b, c)
+}
+```
