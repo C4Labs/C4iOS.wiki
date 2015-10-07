@@ -13,7 +13,7 @@ Use the triple-slash markers `///` to mark documentation, rather than the block 
 Code blocks should be wrapped with 4 ticks (above and below):
 
 ```
-///\`\`\`\`
+///````
 ///func example() {
 ///}
 ///
