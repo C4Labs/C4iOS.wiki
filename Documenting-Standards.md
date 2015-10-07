@@ -7,7 +7,7 @@ This document describes the guidelines and specifications for documenting C4 cod
 The basic rule is "follow the current style". We want the documentation to follow the same formatting style throughout. In particular:
 
 ###### D1
-Use the triple-slash markers `///` to mark documentation, rather than the block quote asterisk `/** */`.
+Use the triple-slash markers `///` to mark documentation, rather than the block quote asterisk `/** */`. The triple-slash should be followed by a single space.
 ```
 ///The example function does nothing, and takes no variables.
 ///
@@ -63,4 +63,16 @@ Do **NOT** do this:
 /// - parameters:
 ///     - red: The red value for the new color [0.0 ... 1.0]
 ///     - green: The green value for the new color [0.0 ... 1.0]
+```
+
+###### D5
+When a function returns an object or variable, use the `returns` declaration.
+
+```
+/// An example method that returns an integer
+/// 
+/// - returns: An integer, defaults to 0.
+func example() -> Int {
+    return 0
+}
 ```
