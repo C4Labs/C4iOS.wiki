@@ -8,7 +8,11 @@ The basic rule is "follow the current style". We want the documentation to follo
 
 ###### D1
 Use the triple-slash markers `///` to mark documentation, rather than the block quote asterisk `/** */`.
-
+```
+///The example function does nothing, and takes no variables.
+///func example() {
+///}
+```
 ###### D2
 Code blocks should be wrapped with 4 ticks (above and below):
 
