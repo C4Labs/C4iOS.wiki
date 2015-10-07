@@ -50,11 +50,8 @@ However, the description of something like an `enum` does not require an example
 
 ```
 /// Rules for determining how a path gets filled with color.
-/// 
-/// ````
-/// public enum FillRule {
-/// }
-/// ````
+public enum FillRule {
+}
 ```
 
 ###### D4
