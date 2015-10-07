@@ -90,6 +90,23 @@ Do **NOT** do this:
 /// - parameter anotherParameter: The green value...
 ```
 
+###### D7
+Remove spaces between a doc0 block and the method it is documenting.
+
+Do this:
+```
+/// An example method
+func exampleMethod() {
+}
+```
+Do **NOT** do this:
+```
+/// An example method
+
+func exampleMethod() {
+}
+```
+
 ##Full Example
 The following is a full example of a documented function:
 
@@ -107,23 +124,6 @@ The following is a full example of a documented function:
 /// - returns: an new ExampleObject
 func exampleMethod(a: CGFloat, b: String, c: Int) {
     return ExampleObject(a, b, c)
-}
-```
-
-###### D7
-Remove spaces between a doc0 block and the method it is documenting.
-
-Do this:
-```
-/// An example method
-func exampleMethod() {
-}
-```
-Do **NOT** do this:
-```
-/// An example method
-
-func exampleMethod() {
 }
 ```
 
