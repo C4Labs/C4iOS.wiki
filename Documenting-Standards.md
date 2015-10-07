@@ -77,6 +77,21 @@ func example() -> Int {
 }
 ```
 
+###### D6
+Always align the parameter descriptions to the longest parameter name.
+
+Do this: 
+```
+/// - parameter red:              The red value for the new color [0.0 ... 1.0]
+/// - parameter anotherParameter: The green value for the new color [0.0 ... 1.0]
+```
+
+Do NOT do this: 
+```
+/// - parameter red: The red value for the new color [0.0 ... 1.0]
+/// - parameter anotherParameter: The green value for the new color [0.0 ... 1.0]
+```
+
 ##Full Example
 The following is a full example of a documented function:
 
@@ -87,7 +102,7 @@ The following is a full example of a documented function:
 /// let eo = exampleMethod(1.0, "myImage", 2)
 /// ````
 ///
-/// - parameter a:     CGFloat
+/// - parameter a: CGFloat
 /// - parameter b: String
 /// - parameter c: Int
 ///
