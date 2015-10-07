@@ -96,3 +96,20 @@ func exampleMethod(a: CGFloat, b: String, c: Int) {
     return ExampleObject(a, b, c)
 }
 ```
+
+##Notes
+The current standards for C4 require you to use the following:
+
+- Description
+- Code example (default to having one, where applicable it can be skipped)
+- parameters
+- returns
+- throws
+
+Apple's [Markup Formatting Reference](https://developer.apple.com/library/ios/documentation/Xcode/Reference/xcode_markup_formatting_ref/CodeSymbolMarkupDelimiters.html#//apple_ref/doc/uid/TP40016497-CH51-SW1) lists a lot of other options like:
+
+- author:
+- version:
+- etc:
+
+For now, we are omitting everything other than the 5 options specified above.
