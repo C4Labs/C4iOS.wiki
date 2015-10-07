@@ -48,3 +48,19 @@ However, the description of something like an `enum` does not require an example
 /// }
 /// ````
 ```
+
+###### D4
+Use the `- parameter param:` syntax instead of Swift's new `- parameters:` syntax.
+
+Do this:
+```
+/// - parameter red: The red value for the new color [0.0 ... 1.0]
+/// - parameter green: The green value for the new color [0.0 ... 1.0]
+```
+
+Do **NOT** do this:
+```
+/// - parameters:
+///     - red: The red value for the new color [0.0 ... 1.0]
+///     - green: The green value for the new color [0.0 ... 1.0]
+```
