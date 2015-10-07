@@ -41,7 +41,7 @@ For example, the `C4Log()` function requires some example code because it can ha
 However, the description of something like an `enum` does not require an example:
 
 ```
-/// Rules for determining the region of a path that gets filled with color.
+/// Rules for determining how a path gets filled with color.
 /// 
 /// ````
 /// public enum FillRule {
