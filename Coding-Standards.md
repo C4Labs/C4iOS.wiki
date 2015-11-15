@@ -17,6 +17,8 @@ Remove Xcode-generated comments and any comments that don't add value to the cod
 Use descriptive names with camel case. Class names should be capitalized, while method names and variables should start with a lower case letter.
 ###### CS5
 There should be exactly one blank line between methods.
+###### CS6
+There should be no space between a variable name and its type or between a function parameter name and it's type. Do `var color: Color` not `var color : Color`.
 
 ## Access Control
 
