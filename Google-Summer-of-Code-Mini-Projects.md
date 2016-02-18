@@ -1,8 +1,8 @@
 We strongly recommend you to submit a small code-related project to C4 as part of your application. Think of this as a "Hello C4" for getting involved with our community, and learning the basic of C4. This mini-project can take one of 3 forms: 
 
-1) find a small bug in C4 that you can improve, submit this for review, 
-2) make a small project using C4 and submit it to the Check This Out or Snippets categories on our discourse, 
-3) submit a valid issue with proper description and code to the C4 github page.
+1. find a small bug in C4 that you can improve, submit this for review, 
+2. make a small project using C4 and submit it to the Check This Out or Snippets categories on our discourse, 
+3. submit a valid issue with proper description and code to the C4 github page.
 
 To complete a mini-project, you will have to go through approximately the following steps:
 
