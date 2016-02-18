@@ -1,7 +1,7 @@
 This is the idea page for Summer of Code 2016 for C4.
 
 ## About apply for GSOC with C4
-If you're interested in applying to our organization for the Summer of Code 2016 we'll have you complete a small mini-project as part of your application. 
+If you're interested in applying to our organization for the Summer of Code 2016 we'll have you complete a small [mini-project](https://github.com/C4Framework/C4iOS/wiki/Google-Summer-of-Code-Microprojects) as part of your application. 
 
 For us, working on C4 is more than just writing code. Though it is about building a framework that is flexible, modern, and useable by a broad base of people, it is really about designing a platform for creative exploration. To accomplish this, everyone contributes, collaborates, communicates, critiques all in the goal of strengthening C4. So, if you're interested in being a part of our group it would be great if you logged onto our [slack channel](http://join-c4.herokuapp.com) to see what we've been discussing, and hop on our newly launched [discourse](http://discourse.c4ios.com).
 
@@ -27,4 +27,3 @@ With the new 3D Touch capabilities on iOS it's possible for us to integrate this
 
 ###Physical Prototyping (e.g. Arduino)
 It would be incredible to easily interface an iOS device with physical prototying boards, and vice-versa. If you're interested in connecting iOS devices to 3rd party hardware like Arduino, then you should propose a concrete task such as: building an easily initiated connection system between iPhone and Arduino, defining communication protocols between iPhone and Arduino, etc. We welcome proposals for other kinds of hardware as well.
-
