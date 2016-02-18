@@ -1,4 +1,4 @@
-![C4 Logo](http://www.c4ios.com/img/logo.png)
+![C4 Logo](http://www.c4ios.com/images/c4logo.png)
 
 Welcome to the C4 Dev wiki.
 
