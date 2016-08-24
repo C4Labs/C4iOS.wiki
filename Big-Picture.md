@@ -8,9 +8,9 @@ eliminate touches (in favour of gestures) from the original API. [Alejandro](htt
 
 It would be great to start outlining a future plan for the core API, including things like:
 
-* coding style guide
+* coding style guide < DONE see: https://github.com/C4Labs/C4iOS/wiki/Coding-Standards
 * how to design "plug-ins"
-* adding C4 to CocoaPods
+* adding C4 to CocoaPods < DONE
 * scoping new features
 * ...? (Please add some here if you think of any)
 
@@ -18,6 +18,10 @@ It would be great to start outlining a future plan for the core API, including t
 There should be a badass app for C4 that showcases the project, it's potential, and gives people the opportunity to see and play with all the examples listed online.
 
 Check out the [[C4 App]] project page.
+
+DONE! See: http://c4ios.com/cosmos/
+
+We didn't do an examples-in-app approach because the examples are often too simple/boring to justify 100 different views. We'd need a better-designed approach and more flexible and interactive examples to justify an "example app"
 
 ## Data Visualization Framework
 At the Resonate Festival, in Belgrade, I talked a bit with [Dominikus](do.minik.us) about the possibility of designing a data visualization framework specific for iOS. Afterwards, we took some of the ideas we came up with and did a pretty decent brainstorm on what that framework might look like. Then, in May, I met with an IRAP advisor who was very interested in the subject of the project. IRAP is a funding agency for industrial research in Canada. The advisor's main contributions were:
@@ -31,6 +35,8 @@ I have more info on our Basecamp brainstorm session, so if you're interested [em
 
 ## Physics Integration
 In April, I had a lot of conversations with [Karl](https://twitter.com/karljensen) about C4 and we got onto the subject of looking at various solutions for building a physics component for C4. He's been doing some research into various kits including Box2D, UIDynamics and SpriteKit to see he can come up with a good way to move forward. There is no basecamp / brainstorm session yet about solutions and directions.
+
+NOTE: I've easily connected scene kit and C4 in the past.
 
 ## Social Integration
 Over the course of the last couple years I've been talking to [Kyle](http://buza.mitplw.com) about the direction of C4. Recently, [Steven](http://www.zanopan.com) mentioned his interest in working on integrating Social frameworks like Twitter, Facebook, etc. to C4; this is an idea that Kyle has also mentioned would be great if we got it right.
@@ -65,3 +71,6 @@ Some things to think about:
 * what do people need from the site that isn't already there?
 
 **PS** By "site" I mean "whatever's next", not specifically a single website that people can browse, but something more like an integrated platform for managing content, connecting with users, and administering the project.
+
+DONE! www.c4ios.com
+except: still haven't figured out a good way to showcase and share sketches (although we did integrate a ScreenRecorder class that makes it easier to create recordings of your sketches).
