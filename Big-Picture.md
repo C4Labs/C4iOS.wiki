@@ -12,6 +12,7 @@ It would be great to start outlining a future plan for the core API, including t
 * how to design "plug-ins"
 * adding C4 to CocoaPods < DONE
 * scoping new features
+* cross device compatibility
 * ...? (Please add some here if you think of any)
 
 ## C4 App
