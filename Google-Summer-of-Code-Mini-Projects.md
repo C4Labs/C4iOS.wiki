@@ -21,3 +21,5 @@ Ideas for Snippets
 * trigger a simple animation from a gesture
 
 You can ping us on slack (http://join-c4.herokuapp.com) or discourse (http://discourse.c4ios.com/) to get in touch if you have any questions.
+
+We hope you apply!
