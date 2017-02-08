@@ -1,13 +1,14 @@
-We're really interested in helping you figure out how to build something really beautiful. So, the theme of your application should be "I WANNA BUILD!"
+We're really interested in helping you figure out how to build something really beautiful. So, the theme of your application should be "I Want to Build!"
 
 # I Want to Build X
-I want to build a simple game with C4.
-I want to build a visualization of my personal data.
-I want to build a crazy interface for my app.
-I want to build a new in-depth tutorial.
-I want to build a ...
+If you want to build something with C4, we want to do everything in our power to get you to the finish line. Your application should have a paragraph or two starting what you want to create. It should start out with "I want to build..."
 
-If you want to build something with C4, we want to do everything in our power to get you to the finish line.
+- I want to build a simple game with C4.
+- I want to build a visualization of my personal data.
+- I want to build a crazy interface for my app.
+- I want to build a new in-depth tutorial.
+- I want to build a ...
+
 
 # Look What I've Built
 Also, we strongly encourage you to submit a mini-project along with your concept. 
